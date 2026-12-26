@@ -15,7 +15,6 @@ Run delivery and revenue reports, find out why a line item isn't delivering, get
 | Claude, ChatGPT, Grok | Add a custom connector with the server URL. |
 | Claude Code | `claude mcp add --transport http riptide https://mcp.riptideads.com/mcp`, then run `/mcp` and sign in. |
 | Cursor | Import this repo as a plugin, or copy `mcp.json` to `.cursor/mcp.json`. |
-| Gemini CLI | `gemini extensions install https://github.com/riptide-ads/riptide-connector`, then run `/mcp auth riptide`. |
 
 Setup steps and the full tool list: [riptideads.com/docs/connector](https://riptideads.com/docs/connector).
 
