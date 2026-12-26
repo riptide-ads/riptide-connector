@@ -1,0 +1,14 @@
+{
+  "name": "riptide",
+  "version": "1.0.0",
+  "description": "Report on ad delivery and revenue, find out why a line item isn't delivering, and manage line items in Riptide.",
+  "author": {
+    "name": "Riptide",
+    "email": "support@riptideads.com"
+  },
+  "homepage": "https://riptideads.com/docs/connector",
+  "repository": "https://github.com/riptide-ads/riptide-connector",
+  "license": "MIT",
+  "logo": "assets/icon.png",
+  "keywords": ["advertising", "ad server", "reporting", "publishers", "mcp"]
+}

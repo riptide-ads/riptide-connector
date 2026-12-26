@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "riptide": { "type": "http", "url": "https://mcp.riptideads.com/mcp" }
+  }
+}

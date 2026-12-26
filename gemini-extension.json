@@ -1,0 +1,10 @@
+{
+  "name": "riptide",
+  "version": "1.0.0",
+  "description": "Report on ad delivery and revenue, find out why a line item isn't delivering, and manage line items in Riptide.",
+  "mcpServers": {
+    "riptide": {
+      "httpUrl": "https://mcp.riptideads.com/mcp"
+    }
+  }
+}
