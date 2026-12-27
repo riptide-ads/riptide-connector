@@ -16,6 +16,7 @@ Run delivery and revenue reports, find out why a line item isn't delivering, get
 | Claude Code | `claude mcp add --transport http riptide https://mcp.riptideads.com/mcp`, then run `/mcp` and sign in. |
 | Cursor | Import this repo as a plugin, or copy `mcp.json` to `.cursor/mcp.json`. |
 | Gemini CLI | `gemini extensions install https://github.com/riptide-ads/riptide-connector`, then run `/mcp auth riptide`. |
+| Kiro | [![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=riptide&config=%7B%22url%22%3A%22https%3A%2F%2Fmcp.riptideads.com%2Fmcp%22%2C%22oauthScopes%22%3A%5B%22tenant%3Aread%22%2C%22tenant%3Awrite%22%5D%7D), then sign in when your browser opens. |
 
 Setup steps and the full tool list: [riptideads.com/docs/connector](https://riptideads.com/docs/connector).
 
